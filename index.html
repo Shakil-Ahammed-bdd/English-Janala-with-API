@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English Janala | Brest Platform for learning English</title>
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
+
+    <!-- font Awesome -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- tailwind + daisy UI  -->
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- font integration -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- stylesheet -->
+
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <!-- navbar -->
+    <header class="shadow-sm">
+      <div class="navbar bg-base-100 w-11/12 mx-auto">
+        <div class="navbar-start">
+          <div class="dropdown">
+            <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h8m-8 6h16"
+                />
+              </svg>
+            </div>
+            <ul
+              tabindex="-1"
+              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+            >
+              <li>
+                <a href="" class="btn btn-outline btn-primary font-semibold"
+                  ><i class="fa-solid fa-circle-question"></i> FAQ</a
+                >
+              </li>
+              <li>
+                <a href="" class="btn btn-outline btn-primary font-semibold"
+                  ><i class="fa-brands fa-leanpub"></i> Learn</a
+                >
+              </li>
+              <li>
+                <a href="" class="btn btn-outline btn-primary font-semibold"
+                  ><i class="fa-solid fa-arrow-right-from-bracket"></i>
+                  Logout</a
+                >
+              </li>
+            </ul>
+          </div>
+          <a href="" class="flex items-center gap-1">
+            <span class="text-lg font-bold">English</span>
+            <img src="./assets/logo.png" alt="" />
+            <span class="font-bangla text-lg font-semibold">জানালা</span>
+          </a>
+        </div>
+        <div class="navbar-end hidden lg:flex">
+          <ul class="menu menu-horizontal px-1 space-x-4">
+            <li>
+              <a href="" class="btn btn-outline btn-primary font-semibold"
+                ><i class="fa-solid fa-circle-question"></i> FAQ</a
+              >
+            </li>
+            <li>
+              <a href="" class="btn btn-outline btn-primary font-semibold"
+                ><i class="fa-brands fa-leanpub"></i> Learn</a
+              >
+            </li>
+            <li>
+              <a href="" class="btn btn-outline btn-primary font-semibold"
+                ><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <!-- banner -->
+    <section
+      class="flex flex-col-reverse md:flex-row gap-5 justify-between items-center py-5 w-11/12 mx-auto"
+    >
+      <div class="content flex-1 text-center md:text-left">
+        <h2 class="text-4xl font-bold mb-8">
+          <span class="text-sky-600">English</span> is Easy !!
+        </h2>
+        <p class="font-bangla">
+          আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা
+          আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে
+          অন্য একটি Level এ
+        </p>
+        <fieldset class="fieldset rounded-box w-xs p-4 my-8">
+          <input type="input" class="input" placeholder="Enter Your Name" />
+
+          <input type="password" class="input" placeholder="Password" />
+
+          <button class="btn btn-ac btn-primary mt-4">Login</button>
+        </fieldset>
+      </div>
+      <div class="image flex-1">
+        <img src="./assets/hero-student.png" alt="" />
+      </div>
+    </section>
+
+    <!-- vocab section -->
+    <section>
+      <h2 class="text-4xl font-bold mb-8 text-center">
+        <span class="text-sky-600">Let's</span> Learn Vacabularies
+      </h2>
+      <div
+        id="level-container"
+        class="flex flex-wrap gap-5 justify-center"
+      ></div>
+    </section>
+
+    <!-- Search section  -->
+
+    <section class="flex justify-center mt-8">
+      <div class="join">
+        <div>
+          <label class="input validator join-item">
+            <input
+              id="input-search"
+              type="text"
+              placeholder="Search Vocabularies"
+              required
+            />
+          </label>
+        </div>
+        <button id="btn-search" class="btn btn-primary join-item">
+          Search
+        </button>
+      </div>
+    </section>
+
+    <!-- spinna loading -->
+    <section id="spinner" class="flex justify-center items-center py-10 hidden">
+      <span class="loading loading-dots loading-xl"></span>
+    </section>
+
+    <!-- word container  -->
+    <section
+      id="word-container"
+      class="bg-gray-100 p-10 w-11/12 mx-auto my-10 rounded-lg grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"
+    >
+      <!-- word container home -->
+      <div
+        class="text-center bg-gray-200 col-span-full rounded-lg py-10 space-y-6 font-bangla"
+      >
+        <p class="text-lg font-semibold text-gray-500">
+          আপনি এখনো কোন Lesson Select করেন নি !
+        </p>
+        <h2 class="text-4xl font-bold">একটি Lesson Select করুন।</h2>
+      </div>
+    </section>
+
+    <!-- Modal Section -->
+    <!-- Open the modal using ID.showModal() method -->
+    <!-- <button class="btn" onclick="my_modal_5.showModal()">open modal</button> -->
+    <dialog id="word_modal" class="modal modal-bottom sm:modal-middle">
+      <div class="modal-box">
+        <div id="details-container" class="space-y-5"></div>
+        <div class="modal-action">
+          <form method="dialog">
+            <!-- if there is a button in form, it will close the modal -->
+            <button class="btn btn-ac btn-primary">Complete Learning</button>
+          </form>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Asked Question section  -->
+    <section class="w-11/12 mx-auto col-span-1 md:col-span-2">
+      <div>
+        <h2 class="text-4xl font-bold mb-8 text-center">
+        <span class="text-sky-600">Frequently</span> Asked Questions
+      </h2>
+      </div>
+      <div class="bg-white border border-gray-200 rounded-xl">
+        <div class="collapse collapse-arrow bg-gray-100 p-2 w-11/12 mx-auto my-4">
+          <input type="radio" name="my-accordion-2" checked="checked" />
+          <div class="collapse-title font-semibold">
+            1. How can I start learning English on this website?
+          </div>
+          <div class="collapse-content text-sm">
+            You can start by exploring our beginner lessons, interactive exercises, and quizzes. We also offer structured courses to guide you step by step.
+          </div>
+        </div>
+        <div class="collapse collapse-arrow bg-gray-100 p-2 w-11/12 mx-auto my-4">
+          <input type="radio" name="my-accordion-2" />
+          <div class="collapse-title font-semibold">
+            2. Is this website free to use?
+          </div>
+          <div class="collapse-content text-sm">
+            Yes, this website is completely free to use. You can access our lessons and resources without any cost.
+          </div>
+        </div>
+        <div class="collapse collapse-arrow bg-gray-100 p-2 w-11/12 mx-auto my-4">
+          <input type="radio" name="my-accordion-2" />
+          <div class="collapse-title font-semibold">
+            3.  Do I need to create an account?
+          </div>
+          <div class="collapse-content text-sm">
+            No, you don't need to create an account to access the basic lessons. However, creating an account allows you to track your progress, save your learning history, and access additional features.
+          </div>
+        </div>
+        <div class="collapse collapse-arrow bg-gray-100 p-2 w-11/12 mx-auto my-4">
+          <input type="radio" name="my-accordion-2" />
+          <div class="collapse-title font-semibold">
+            4. How can I build my English vocabulary?
+          </div>
+          <div class="collapse-content text-sm">
+            You can build your English vocabulary by learning new words every day, reading books and articles, watching English videos, listening to podcasts, and practicing with quizzes and flashcards. Consistent practice is the key to improving your vocabulary.
+          </div>
+        </div>
+        <div class="collapse collapse-arrow bg-gray-100 p-2 w-11/12 mx-auto my-4">
+          <input type="radio" name="my-accordion-2" />
+          <div class="collapse-title font-semibold">
+            5. Do you offer certificates for completed courses?
+          </div>
+          <div class="collapse-content text-sm">
+            No, we do not offer certificates for completed courses at the moment. Our main focus is to provide free, high-quality learning resources to help you improve your English skills.
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer section  -->
+
+    <section class="flex justify-between p-10 w-full border border-sodi-2 mt-40 bg-sky-100 ">
+      <div class="my-10">
+        <div class="flex items-center gap-2">
+          <h3 class="font-semibold">English</h3>
+          <img src="./assets/logo.png" alt="LOGO">
+          <span class="font-bangla font-medium">জানালা</span>
+        </div>
+        <small class="font-bangla text-gray-500 font-medium">ইংরেজি শিখুন সহজে</small> <br>
+        <small class="text-gray-500 font-medium">Providing ED-Tech Applications since 2026</small>
+      </div>
+      <div class="mt-23">
+        <small class="text-sm text-gray-500">FOLLOW US</small>
+        <div class="flex gap-4 mt-2">
+          <a href=""><i class="fa-brands fa-github text-2xl"></i></a>
+          <a href=""><i class="fa-brands fa-linkedin text-2xl text-blue-800"></i></a>
+          <a href=""><i class="fa-brands fa-facebook text-2xl text-blue-700"></i></a>
+          <a href=""><i class="fa-brands fa-youtube text-2xl text-red-700"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- join script  -->
+    <script src="./script/index.js"></script>
+  </body>
+</html>
